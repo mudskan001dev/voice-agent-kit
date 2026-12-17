@@ -25,7 +25,7 @@ This kit eliminates third-party markups by connecting your web browser directly 
 
 ### 2. Setup
 ```bash
-git clone https://github.com/ravi-choudhary9708/voice-agent-kit.git
+git clone https://github.com/mudskan001dev/voice-agent-kit.git
 cd voice-agent-kit
 
 cp .env.example .env
