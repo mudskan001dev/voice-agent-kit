@@ -1,0 +1,4 @@
+# Real-time AI Voice Agent Kit
+# Built with Python standard library.
+# Optional utilities:
+python-dotenv>=1.0.0
